@@ -25,7 +25,7 @@ Plataforma 2D de ação com rolagem lateral, no estilo dos clássicos do Super
 Mario, ambientado no Inferno medieval. O jogador controla Sir Aldric, um
 cavaleiro templário que luta com a espada Misericórdia através de três
 círculos do Inferno até o trono do demônio Belial. Pelo caminho ele quebra
-pedras, golpeia altares profanados, quica sobre demônios com a espada e recolhe
+pedras, golpeia altares profanados e recolhe
 as contas do rosário da esposa, que decidem qual dos dois finais o jogador vê.
 
 **Premissa:** em 1291, durante a queda de Acre, Aldric sobreviveu fazendo um
